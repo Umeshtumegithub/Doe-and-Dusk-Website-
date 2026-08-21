@@ -1,341 +1,450 @@
 <!DOCTYPE html>
 
-<html lang="en"><head>
+<html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Checkout - MAISON</title>
+<title>Women's Dresses - MAISON EDITORIAL</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              "colors": {
-                      "surface-dim": "#dbdad9",
-                      "on-primary-fixed": "#1c1b1b",
-                      "on-secondary": "#ffffff",
-                      "surface-variant": "#e3e2e2",
-                      "on-primary-container": "#858383",
-                      "on-secondary-container": "#63635f",
-                      "inverse-on-surface": "#f2f0f0",
-                      "surface-container": "#efeded",
-                      "on-tertiary-fixed-variant": "#5c4210",
-                      "surface-container-highest": "#e3e2e2",
-                      "tertiary-fixed": "#ffdeaa",
-                      "inverse-primary": "#c8c6c5",
-                      "on-tertiary": "#ffffff",
-                      "surface-bright": "#faf9f9",
-                      "background": "#faf9f9",
-                      "on-secondary-fixed-variant": "#474744",
-                      "surface-container-high": "#e9e8e8",
-                      "tertiary": "#000000",
-                      "surface-container-low": "#f4f3f3",
-                      "on-error-container": "#93000a",
-                      "primary-container": "#1c1b1b",
-                      "on-background": "#1b1c1c",
-                      "primary-fixed": "#e5e2e1",
-                      "inverse-surface": "#2f3031",
-                      "on-surface-variant": "#444748",
-                      "tertiary-container": "#271900",
-                      "surface-tint": "#5f5e5e",
-                      "on-tertiary-fixed": "#271900",
-                      "surface": "#faf9f9",
-                      "primary-fixed-dim": "#c8c6c5",
-                      "on-secondary-fixed": "#1b1c19",
-                      "secondary": "#5e5e5b",
-                      "on-error": "#ffffff",
-                      "outline-variant": "#c4c7c7",
-                      "tertiary-fixed-dim": "#e6c183",
-                      "secondary-fixed": "#e4e2dd",
-                      "on-primary": "#ffffff",
-                      "error-container": "#ffdad6",
-                      "on-tertiary-container": "#9f7f47",
-                      "primary": "#000000",
-                      "surface-container-lowest": "#ffffff",
-                      "outline": "#747878",
-                      "on-surface": "#1b1c1c",
-                      "secondary-fixed-dim": "#c8c6c2",
-                      "error": "#ba1a1a",
-                      "on-primary-fixed-variant": "#474746",
-                      "secondary-container": "#e1dfdb"
-              },
-              "borderRadius": {
-                      "DEFAULT": "0.25rem",
-                      "lg": "0.5rem",
-                      "xl": "0.75rem",
-                      "full": "9999px"
-              },
-              "spacing": {
-                      "margin-desktop": "64px",
-                      "unit": "8px",
-                      "section-gap": "120px",
-                      "container-max": "1280px",
-                      "margin-mobile": "20px",
-                      "gutter": "24px"
-              },
-              "fontFamily": {
-                      "body-md": [
-                              "Hanken Grotesk"
-                      ],
-                      "display-lg": [
-                              "Playfair Display"
-                      ],
-                      "body-lg": [
-                              "Hanken Grotesk"
-                      ],
-                      "headline-lg": [
-                              "Playfair Display"
-                      ],
-                      "headline-md": [
-                              "Playfair Display"
-                      ],
-                      "headline-lg-mobile": [
-                              "Playfair Display"
-                      ],
-                      "label-caps": [
-                              "Hanken Grotesk"
-                      ],
-                      "button": [
-                              "Hanken Grotesk"
-                      ]
-              },
-              "fontSize": {
-                      "body-md": [
-                              "16px",
-                              {
-                                      "lineHeight": "24px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "display-lg": [
-                              "64px",
-                              {
-                                      "lineHeight": "72px",
-                                      "letterSpacing": "-0.02em",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "body-lg": [
-                              "18px",
-                              {
-                                      "lineHeight": "28px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "headline-lg": [
-                              "40px",
-                              {
-                                      "lineHeight": "48px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "headline-md": [
-                              "24px",
-                              {
-                                      "lineHeight": "32px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "headline-lg-mobile": [
-                              "32px",
-                              {
-                                      "lineHeight": "40px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "label-caps": [
-                              "12px",
-                              {
-                                      "lineHeight": "16px",
-                                      "letterSpacing": "0.1em",
-                                      "fontWeight": "600"
-                              }
-                      ],
-                      "button": [
-                              "14px",
-                              {
-                                      "lineHeight": "20px",
-                                      "letterSpacing": "0.05em",
-                                      "fontWeight": "500"
-                              }
-                      ]
-              }
-      },
-          },
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dbdad9",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e3e2e2",
+                        "on-primary-container": "#858383",
+                        "on-secondary-container": "#63635f",
+                        "inverse-on-surface": "#f2f0f0",
+                        "surface-container": "#efeded",
+                        "on-tertiary-fixed-variant": "#5c4210",
+                        "surface-container-highest": "#e3e2e2",
+                        "tertiary-fixed": "#ffdeaa",
+                        "inverse-primary": "#c8c6c5",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#faf9f9",
+                        "background": "#faf9f9",
+                        "on-secondary-fixed-variant": "#474744",
+                        "surface-container-high": "#e9e8e8",
+                        "tertiary": "#000000",
+                        "surface-container-low": "#f4f3f3",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#1c1b1b",
+                        "on-background": "#1b1c1c",
+                        "primary-fixed": "#e5e2e1",
+                        "inverse-surface": "#2f3031",
+                        "on-surface-variant": "#444748",
+                        "tertiary-container": "#271900",
+                        "surface-tint": "#5f5e5e",
+                        "on-tertiary-fixed": "#271900",
+                        "surface": "#faf9f9",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-secondary-fixed": "#1b1c19",
+                        "secondary": "#5e5e5b",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-fixed-dim": "#e6c183",
+                        "secondary-fixed": "#e4e2dd",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#9f7f47",
+                        "primary": "#000000",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#747878",
+                        "on-surface": "#1b1c1c",
+                        "secondary-fixed-dim": "#c8c6c2",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#474746",
+                        "secondary-container": "#e1dfdb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "button": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "button": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                }
+            }
         }
     </script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Playfair+Display:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
         }
-        input:focus {
-            outline: none;
-            box-shadow: none;
+        
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: theme('colors.surface');
+        }
+        ::-webkit-scrollbar-thumb {
+            background: theme('colors.outline-variant');
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: theme('colors.outline');
         }
     </style>
 </head>
-<body class="bg-background text-on-background antialiased font-body-md text-body-md">
-<!-- Simplified TopNavBar (Transactional) -->
-<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300">
-<div class="flex justify-center items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<a class="font-display-lg text-headline-md tracking-tighter text-primary" href="#">MAISON</a>
-</div>
-</header>
-<main class="pt-[100px] pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
-<!-- Left Column: Shipping & Payment -->
-<div class="lg:col-span-7 xl:col-span-8 flex flex-col gap-12">
-<!-- Shipping Details -->
-<section>
-<h2 class="font-headline-md text-headline-md mb-8">Shipping Details</h2>
-<form class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-8">
-<div class="col-span-1 md:col-span-2">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Email Address</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" placeholder="your@email.com" type="email"/>
-</div>
-<div class="col-span-1">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">First Name</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" type="text"/>
-</div>
-<div class="col-span-1">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Last Name</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" type="text"/>
-</div>
-<div class="col-span-1 md:col-span-2">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Address Line 1</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" type="text"/>
-</div>
-<div class="col-span-1 md:col-span-2">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Address Line 2 (Optional)</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" type="text"/>
-</div>
-<div class="col-span-1">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">City</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" type="text"/>
-</div>
-<div class="col-span-1">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Postal Code</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" type="text"/>
-</div>
-<div class="col-span-1 md:col-span-2">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Country</label>
-<select class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors">
-<option>United States</option>
-<option>United Kingdom</option>
-<option>Canada</option>
-<option>Australia</option>
-</select>
-</div>
-</form>
-</section>
-<hr class="border-t border-outline-variant/30"/>
-<!-- Payment Section -->
-<section>
-<h2 class="font-headline-md text-headline-md mb-8">Payment</h2>
-<div class="flex gap-4 mb-8">
-<button class="flex-1 py-3 border border-primary bg-surface flex items-center justify-center gap-2 hover:bg-surface-container transition-colors">
-<span class="material-symbols-outlined" data-icon="credit_card">credit_card</span>
-<span class="font-button text-button">Credit Card</span>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<!-- Navigation Links (Hidden on Mobile) -->
+<ul class="hidden md:flex items-center space-x-8 font-label-caps text-label-caps">
+<li><a class="text-primary dark:text-on-primary-fixed border-b border-primary pb-1" href="#">Collections</a></li>
+<li><a class="text-on-surface-variant dark:text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">New Arrivals</a></li>
+<li><a class="text-on-surface-variant dark:text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Lookbook</a></li>
+<li><a class="text-on-surface-variant dark:text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Archive</a></li>
+</ul>
+<!-- Mobile Menu Toggle -->
+<button aria-label="Menu" class="md:hidden text-primary dark:text-on-primary-fixed cursor-pointer active:opacity-70 p-2 -ml-2">
+<span class="material-symbols-outlined text-2xl">menu</span>
 </button>
-<button class="flex-1 py-3 border border-outline-variant text-on-surface-variant flex items-center justify-center gap-2 hover:bg-surface-container transition-colors">
-<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
-<span class="font-button text-button">PayPal</span>
+<!-- Brand Logo -->
+<a class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-on-primary-fixed absolute left-1/2 transform -translate-x-1/2" href="#">
+                MAISON
+            </a>
+<!-- Trailing Icons -->
+<div class="flex items-center space-x-4 md:space-x-6 text-primary dark:text-on-primary-fixed">
+<button aria-label="Search" class="cursor-pointer active:opacity-70 hover:text-primary transition-colors duration-300">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button aria-label="Person" class="cursor-pointer active:opacity-70 hover:text-primary transition-colors duration-300 hidden md:block">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</button>
+<button aria-label="Favorite" class="cursor-pointer active:opacity-70 hover:text-primary transition-colors duration-300 hidden md:block">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<button aria-label="Shopping Bag" class="cursor-pointer active:opacity-70 hover:text-primary transition-colors duration-300 relative">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary w-4 h-4 rounded-full flex items-center justify-center text-[9px] font-bold">2</span>
 </button>
 </div>
-<form class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-8">
-<div class="col-span-1 md:col-span-2 relative">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Card Number</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors pr-10" placeholder="0000 0000 0000 0000" type="text"/>
-<span class="material-symbols-outlined absolute right-0 bottom-2 text-outline" data-icon="credit_card">credit_card</span>
 </div>
-<div class="col-span-1">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Expiry Date</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" placeholder="MM/YY" type="text"/>
-</div>
-<div class="col-span-1">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">CVV</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" placeholder="123" type="text"/>
-</div>
-<div class="col-span-1 md:col-span-2">
-<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Name on Card</label>
-<input class="w-full border-0 border-b border-outline-variant bg-transparent py-2 px-0 focus:border-primary focus:ring-0 transition-colors" type="text"/>
-</div>
-</form>
-</section>
-</div>
-<!-- Right Column: Order Summary -->
-<div class="lg:col-span-5 xl:col-span-4">
-<div class="bg-surface-container p-8 sticky top-[120px]">
-<h2 class="font-headline-md text-headline-md mb-8 border-b border-outline-variant/30 pb-4">Order Summary</h2>
-<!-- Item 1 -->
-<div class="flex items-start gap-4 mb-6">
-<div class="w-20 h-24 bg-surface-variant shrink-0">
-<img class="w-full h-full object-cover" data-alt="A high-fashion editorial close-up of a minimalist cream-colored structured blazer hanging elegantly on a simple metal rack against a stark white studio background. Soft, diffused lighting highlights the premium texture and subtle tailoring of the garment. Minimalist luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8PCDdNt9bsbgrBRrj0l2uVzmsDBN-gzJ3vObUdiRRCJtghlAqs_3mkluh_YYkWf01SOdOJfjGhGG983dtx7hbEkvc-fjsaSpFqF7T7YLS89mlpaDQoBAO9ZM8cwtHwehhlAm7e-eVpGR0fYqUF7FHIvYwzb0gLf1V62XIIg3kR-fu8UganFh4k8Pxe2rFHSs8ob2VBsGbxqfjrMZpdqQA7n8LATlOA7PuZ-dD2QnM7uxgKadHkDU"/>
-</div>
-<div class="flex flex-col justify-between h-24 flex-1">
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[80px]"> <!-- pt-[80px] to offset fixed nav -->
+<!-- Breadcrumbs & Page Header -->
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-8">
+<nav aria-label="Breadcrumb" class="mb-8">
+<ol class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">HOME</a></li>
+<li><span class="mx-2">/</span></li>
+<li><a class="hover:text-primary transition-colors" href="#">COLLECTIONS</a></li>
+<li><span class="mx-2">/</span></li>
+<li aria-current="page" class="text-primary">DRESSES</li>
+</ol>
+</nav>
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6 border-b border-outline-variant/30 pb-6">
 <div>
-<h3 class="font-body-lg text-body-lg text-on-surface">Structured Wool Blazer</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mt-1">Cream / M</p>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2">Dresses</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Curated silhouettes designed with architectural precision. Fluid fabrics meeting structured lines in our signature minimal aesthetic.</p>
 </div>
-<p class="font-body-lg text-body-lg text-on-surface">$ 450.00</p>
-</div>
-</div>
-<!-- Item 2 -->
-<div class="flex items-start gap-4 mb-8">
-<div class="w-20 h-24 bg-surface-variant shrink-0">
-<img class="w-full h-full object-cover" data-alt="A sophisticated flat lay photograph of a minimalist black leather tote bag resting on a pristine, subtly textured beige surface. The lighting is clean and architectural, creating sharp, elegant shadows that emphasize the high-quality smooth leather and precise stitching. High-end editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-IhZdY4qqqmSIvlXJn476iX_IK3BWdkyQhJNgxNnOqYuH6EVU2MUyu6unqup6jHA6rZxkPD2ny32NYMNJO9x6oAlYzf92ygydirZizxKxef_Ag9arrwSxfnWKwXU2NymY35l0Q_um3xg3AExSh3ILMtVyWnIFzcgd6YRE8dealmAygra3nj00ugZX9NFNXY_HX47nmWsGKcCHgvbWzjUpnOeu7N6XfDtDLlHxyOiJRHPETdOYA90"/>
-</div>
-<div class="flex flex-col justify-between h-24 flex-1">
-<div>
-<h3 class="font-body-lg text-body-lg text-on-surface">Leather Archive Tote</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mt-1">Noir / OS</p>
-</div>
-<p class="font-body-lg text-body-lg text-on-surface">$ 320.00</p>
-</div>
-</div>
-<!-- Calculations -->
-<div class="border-t border-outline-variant/30 pt-6 space-y-4 mb-6">
-<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
-<span>Subtotal</span>
-<span>$ 770.00</span>
-</div>
-<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
-<span>Shipping</span>
-<span>Calculated at next step</span>
-</div>
-<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
-<span>Taxes</span>
-<span>$ 0.00</span>
+<div class="flex items-center space-x-4 w-full md:w-auto justify-between md:justify-end">
+<span class="font-label-caps text-label-caps text-on-surface-variant hidden md:inline">24 RESULTS</span>
+<div class="relative group">
+<button class="flex items-center space-x-2 font-label-caps text-label-caps text-primary border-b border-primary pb-1 group-hover:opacity-70 transition-opacity">
+<span>SORT BY: NEWEST</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<!-- Sort Dropdown (Hover) -->
+<div class="absolute right-0 top-full mt-2 w-48 bg-surface border border-outline-variant/30 hidden group-hover:block z-20 shadow-sm">
+<ul class="py-2">
+<li><a class="block px-4 py-2 font-label-caps text-label-caps text-primary bg-surface-container-low hover:bg-surface-container transition-colors" href="#">NEWEST</a></li>
+<li><a class="block px-4 py-2 font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container transition-colors" href="#">PRICE: HIGH TO LOW</a></li>
+<li><a class="block px-4 py-2 font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container transition-colors" href="#">PRICE: LOW TO HIGH</a></li>
+</ul>
 </div>
 </div>
-<!-- Total -->
-<div class="border-t border-outline-variant/30 pt-6 mb-8 flex justify-between items-center">
-<span class="font-headline-md text-headline-md">Total</span>
-<span class="font-headline-md text-headline-md">$ 770.00</span>
 </div>
-<!-- Place Order Button -->
-<button class="w-full bg-primary text-on-primary py-4 px-8 font-button text-button hover:bg-surface-tint transition-colors mb-6">
-                        PLACE ORDER
-                    </button>
-<!-- Trust Badges -->
-<div class="flex items-center justify-center gap-2 text-on-surface-variant font-label-caps text-label-caps">
-<span class="material-symbols-outlined text-[16px]" data-icon="lock">lock</span>
-<span>SECURE ENCRYPTED PAYMENT</span>
 </div>
+</div>
+<!-- PLP Layout Grid -->
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-section-gap flex flex-col md:flex-row gap-gutter">
+<!-- Filters Sidebar -->
+<aside class="w-full md:w-[240px] flex-shrink-0 hidden md:block">
+<div class="sticky top-[100px] space-y-8 pr-6">
+<!-- Filter Group: Category -->
+<div class="border-b border-outline-variant/30 pb-6">
+<button class="flex justify-between items-center w-full font-label-caps text-label-caps text-primary mb-4">
+<span>CATEGORY</span>
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors flex justify-between" href="#"><span>Maxi Dresses</span> <span class="text-outline text-sm">(8)</span></a></li>
+<li><a class="text-primary flex justify-between font-medium" href="#"><span>Midi Dresses</span> <span class="text-outline text-sm">(12)</span></a></li>
+<li><a class="hover:text-primary transition-colors flex justify-between" href="#"><span>Mini Dresses</span> <span class="text-outline text-sm">(4)</span></a></li>
+</ul>
+</div>
+<!-- Filter Group: Size -->
+<div class="border-b border-outline-variant/30 pb-6">
+<button class="flex justify-between items-center w-full font-label-caps text-label-caps text-primary mb-4">
+<span>SIZE</span>
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<div class="flex flex-wrap gap-2">
+<button class="w-10 h-10 border border-outline-variant text-on-surface-variant font-label-caps text-label-caps hover:border-primary hover:text-primary transition-colors">XS</button>
+<button class="w-10 h-10 border border-primary bg-primary text-on-primary font-label-caps text-label-caps">S</button>
+<button class="w-10 h-10 border border-outline-variant text-on-surface-variant font-label-caps text-label-caps hover:border-primary hover:text-primary transition-colors">M</button>
+<button class="w-10 h-10 border border-outline-variant text-on-surface-variant font-label-caps text-label-caps hover:border-primary hover:text-primary transition-colors">L</button>
+<button class="w-10 h-10 border border-outline-variant text-on-surface-variant text-opacity-30 cursor-not-allowed font-label-caps text-label-caps relative overflow-hidden">
+                                XL
+                                <div class="absolute inset-0 bg-outline-variant/20 w-[141%] h-[1px] transform rotate-45 origin-top-left -ml-1"></div>
+</button>
+</div>
+</div>
+<!-- Filter Group: Color -->
+<div class="border-b border-outline-variant/30 pb-6">
+<button class="flex justify-between items-center w-full font-label-caps text-label-caps text-primary mb-4">
+<span>COLOR</span>
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<div class="flex flex-wrap gap-3">
+<button aria-label="Black" class="w-6 h-6 rounded-full bg-black ring-1 ring-offset-2 ring-primary"></button>
+<button aria-label="White" class="w-6 h-6 rounded-full bg-white ring-1 ring-outline-variant hover:ring-primary transition-colors"></button>
+<button aria-label="Beige" class="w-6 h-6 rounded-full bg-[#E5E0D8] ring-1 ring-outline-variant hover:ring-primary transition-colors"></button>
+<button aria-label="Charcoal" class="w-6 h-6 rounded-full bg-[#4A5568] ring-1 ring-outline-variant hover:ring-primary transition-colors"></button>
+</div>
+</div>
+<!-- Active Filters Indicator -->
+<div class="pt-4">
+<button class="font-label-caps text-label-caps text-outline hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-0.5">CLEAR FILTERS</button>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-grow">
+<!-- Mobile Filter Toggle (Visible only on mobile) -->
+<button class="w-full md:hidden mb-6 py-3 border border-outline-variant text-primary font-label-caps text-label-caps flex items-center justify-center space-x-2">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>FILTERS &amp; SORT</span>
+</button>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-12 md:gap-x-6 md:gap-y-16">
+<!-- Product Card 1 -->
+<article class="group relative flex flex-col">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 cursor-pointer">
+<img alt="Structured Silk Midi Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A full-length editorial fashion photograph of a model wearing a minimalist, structural black silk midi dress. The lighting is soft and directional, creating high-contrast shadows against a stark white studio backdrop. The mood is sophisticated, moody, and high-fashion, emphasizing the clean lines and luxurious drape of the fabric in an effortless luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrscXD2JTogNw2RGYZkBY-5bBLkxwrHmn0mGwkD1yGHFt7W-LxC7ssAEr70NjjSsAKuE2lwLoum_T1CYIrt79xZxO42JyVqXJLsikFckdd4ITDpoynknX7HrhhwM0xj4cZGI9TSrIwgw_hmDE0niFLDzer1Bq6wgAFhI839udmVuiTT6ydp3_4oxMssioRUNXYBQVJM8n8pgfBDtXIPTv5Cx_LXRXq8ACdvgisxl5lciSzZ6-HaRo"/>
+<!-- Hover Actions -->
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<button class="w-full bg-surface/90 backdrop-blur-sm text-primary font-button text-button py-3 hover:bg-primary hover:text-on-primary transition-colors duration-300 flex items-center justify-center space-x-2">
+<span>QUICK ADD</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<!-- Persistent Favorite Icon -->
+<button aria-label="Add to favorites" class="absolute top-3 right-3 text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex flex-col items-center text-center">
+<h3 class="font-body-lg text-body-lg text-primary mb-1"><a href="#">Structured Silk Midi</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$450</p>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="group relative flex flex-col">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 cursor-pointer">
+<img alt="Asymmetric Drape Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A close-up editorial shot of an asymmetric draped ivory dress. The fabric gathers elegantly at the waist. The lighting is warm and bright, highlighting the texture of the matte crepe fabric. The background is a soft beige, maintaining a clean, minimalist, and premium visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-LaDTPLpW8_aGWYx8CfqEIJ_O0dFfGuEw9QOpk4gCRqhCf5vwAJ0bKXc2c7As-hTL3-jnkbMrIJdnaL49zIn-3Jh0FkPdrtoYgWkI8OYXJl6M8KzUPfjnuwdNG1KqdVCsmmGhDJM2bk9sP3wjYIySeOt-AiEXab61YGmECCWhw9h2gYfePETEeF_6_WBY8SFlycZrbynUqUOQJeL0QaQQH2hyMRaR1oPuUzEnfrHWe0mRdXTuUHw"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<button class="w-full bg-surface/90 backdrop-blur-sm text-primary font-button text-button py-3 hover:bg-primary hover:text-on-primary transition-colors duration-300 flex items-center justify-center space-x-2">
+<span>QUICK ADD</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<button aria-label="Add to favorites" class="absolute top-3 right-3 text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<div class="absolute top-3 left-3 bg-surface text-primary font-label-caps text-label-caps px-2 py-1 text-[10px]">NEW</div>
+</div>
+<div class="flex flex-col items-center text-center">
+<h3 class="font-body-lg text-body-lg text-primary mb-1"><a href="#">Asymmetric Drape</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$380</p>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="group relative flex flex-col">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 cursor-pointer">
+<img alt="Column Knit Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A fashion editorial image showing a model in a stark, minimalist grey column dress. The model is positioned off-center in a vast, empty concrete room bathed in natural, diffused sunlight. The aesthetic is raw yet refined, emphasizing architectural shapes and effortless luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4dzIud1ltS2GHrod2olY-P1UzBfl0Ncglw1y0piYWjbQlY3U6_w5i7fT6otgBc3FRaC9ps23BXVl3cM2CLP2q2FS-U7fdMZ1gL-rLWlHBlyHa2s385bKyAeAKuaytgGHFXYVd0Qiba9EB-ETnWx2aXXAFLG16g8I9OPYVZ_0JCe_HYTdEEA65zIxtbtb0GHMdBdmk4rTjd6F9VOAuKvwqb13o1VoAN0mdRspO3-amwpJTZHXlwsg"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<button class="w-full bg-surface/90 backdrop-blur-sm text-primary font-button text-button py-3 hover:bg-primary hover:text-on-primary transition-colors duration-300 flex items-center justify-center space-x-2">
+<span>QUICK ADD</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<button aria-label="Add to favorites" class="absolute top-3 right-3 text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex flex-col items-center text-center">
+<h3 class="font-body-lg text-body-lg text-primary mb-1"><a href="#">Column Knit Dress</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$295</p>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="group relative flex flex-col">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 cursor-pointer">
+<img alt="Halter Slip Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A detail-focused studio photograph of a dark navy slip dress featuring a very thin, precise halter neckline. The background is slightly darker than the dress, creating a subtle tonal layering effect. The mood is intimate and premium, utilizing stark minimalism to draw attention to the garment's delicate construction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRFU07TnbLkEFRyizbC2cwkWlF17MrjKKa0ZeH2yy9rkhaDySzPpB1NX_crH5Tv5xFilPk8dfCFXQjHcberjJKi0aTKrtm8JcjZCnwGlKLcZWBcP1o_LjSEk9N7ej2I_sBdbesNJGCKCKA9iP5tvOYs4Ybhb5ddBOOEjdobMurriuEhvgeVQoc8fl8jI-g_wWiPPN9__zIP4MlhtUIOp0WYGr7JzJMJO1iel-uZXfj-d1gyTpdkcU"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<button class="w-full bg-surface/90 backdrop-blur-sm text-primary font-button text-button py-3 hover:bg-primary hover:text-on-primary transition-colors duration-300 flex items-center justify-center space-x-2">
+<span>QUICK ADD</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<button aria-label="Add to favorites" class="absolute top-3 right-3 text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex flex-col items-center text-center">
+<h3 class="font-body-lg text-body-lg text-primary mb-1"><a href="#">Halter Slip</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$320</p>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="group relative flex flex-col">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 cursor-pointer">
+<img alt="Poplin Shirt Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A full-length shot of a model walking outdoors wearing a loose, flowing poplin shirt dress in crisp white. The environment is an abstract, sun-drenched architectural space with sharp shadows. The aesthetic communicates effortless luxury and modern digital fluidity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg-zNyGQxDg9Qp-j2uGZUAktcGzcvEQYBJ5BUAEstnDRSa6chfzcgVoAp4x-gk-S_ro6FH2gbBncugSS-bZzFiGAb5LTbaqZqkspMIku4QMdhjzzdRvSC5kiCjCJuAsM91X6ExaiwVxxQXcYnVLZtShGU_1ciHh1VR29xjRTOed1c1EbKPnUa2kSJtyHq0XC9SA9PZwSafaadRmGSoci4G6NJnZsFek4_KWilZDTTxcBq8of2g9_8"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<button class="w-full bg-surface/90 backdrop-blur-sm text-primary font-button text-button py-3 hover:bg-primary hover:text-on-primary transition-colors duration-300 flex items-center justify-center space-x-2">
+<span>QUICK ADD</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<button aria-label="Add to favorites" class="absolute top-3 right-3 text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex flex-col items-center text-center">
+<h3 class="font-body-lg text-body-lg text-primary mb-1"><a href="#">Poplin Shirt Dress</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$410</p>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="group relative flex flex-col">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden mb-4 cursor-pointer">
+<img alt="Tailored Wool Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A highly stylized editorial image of a tailored wool blend dress in a deep charcoal color. The model is seated in a minimalist chair against a pale beige background. The lighting highlights the heavy, premium texture of the fabric. The composition utilizes heavy whitespace to convey a high-end magazine spread feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN74jHIC1mLi176fTYWaBu8p7E-kg94uscRXYWjZZb8xdOXz5FC5XM9_SSZD9jFCB-2WMMED7Xwy-s4FJr0G4N2T13Z9FXJ4RYXQfJ1hnrBMy-3atXljDSci_hIqk7GWrK7mq7vTgiuajv4oeLlFPjCBqfc0kvhGWKAsJVttAvieR6S6otXDy9ji-W6K9qrr-4tFMIHi4l26nF2Jrn34R47ULsFI4Ru2cVvtyRR570AhY91pAw_yw"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<button class="w-full bg-surface/90 backdrop-blur-sm text-primary font-button text-button py-3 hover:bg-primary hover:text-on-primary transition-colors duration-300 flex items-center justify-center space-x-2">
+<span>QUICK ADD</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<button aria-label="Add to favorites" class="absolute top-3 right-3 text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<div class="absolute top-3 left-3 bg-surface-container-highest text-primary font-label-caps text-label-caps px-2 py-1 text-[10px]">SOLD OUT</div>
+</div>
+<div class="flex flex-col items-center text-center opacity-60">
+<h3 class="font-body-lg text-body-lg text-primary mb-1"><a href="#">Tailored Wool Dress</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$550</p>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-16 flex justify-center items-center space-x-8 border-t border-outline-variant/30 pt-8">
+<button class="text-outline hover:text-primary transition-colors flex items-center space-x-2 font-label-caps text-label-caps" disabled="">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+<span>PREV</span>
+</button>
+<div class="flex space-x-4 font-body-md text-body-md">
+<span class="text-primary border-b border-primary pb-1">1</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">2</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">3</a>
+<span class="text-outline">...</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">8</a>
+</div>
+<button class="text-primary hover:text-outline transition-colors flex items-center space-x-2 font-label-caps text-label-caps">
+<span>NEXT</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
 </div>
 </div>
 </div>
 </main>
-<!-- Footer (Suppressed Navigation, kept minimal for checkout context) -->
-<footer class="bg-surface-container w-full py-section-gap px-margin-desktop">
-<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-<div class="font-display-lg text-headline-md text-primary">MAISON</div>
-<div class="font-label-caps text-label-caps text-on-surface-variant">
-                © 2024 MAISON EDITORIAL. SECURE CHECKOUT.
+<!-- Footer Component -->
+<footer class="bg-surface-container dark:bg-primary-container w-full py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t bg-surface-container-low dark:bg-primary-container">
+<!-- Brand Area -->
+<div class="col-span-1 md:col-span-4 mb-12 text-center md:text-left flex flex-col md:flex-row justify-between items-center md:items-end border-b border-outline-variant/30 pb-8">
+<div class="font-display-lg text-headline-md text-primary dark:text-on-primary-fixed mb-6 md:mb-0">
+                MAISON
+            </div>
+<div class="text-on-surface-variant dark:text-on-primary-container font-label-caps text-label-caps">
+                © 2024 MAISON EDITORIAL. ALL RIGHTS RESERVED.
             </div>
 </div>
+<!-- Links Grid -->
+<div class="col-span-1 space-y-4">
+<a class="block text-on-surface dark:text-on-primary-fixed font-body-md text-body-md hover:text-primary dark:hover:text-on-primary-fixed transition-all" href="#">Sustainability</a>
+<a class="block text-on-surface dark:text-on-primary-fixed font-body-md text-body-md hover:text-primary dark:hover:text-on-primary-fixed transition-all" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="col-span-1 space-y-4">
+<a class="block text-on-surface dark:text-on-primary-fixed font-body-md text-body-md hover:text-primary dark:hover:text-on-primary-fixed transition-all" href="#">Privacy Policy</a>
+<a class="block text-on-surface dark:text-on-primary-fixed font-body-md text-body-md hover:text-primary dark:hover:text-on-primary-fixed transition-all" href="#">Terms of Service</a>
+</div>
+<div class="col-span-1 space-y-4">
+<a class="block text-on-surface dark:text-on-primary-fixed font-body-md text-body-md hover:text-primary dark:hover:text-on-primary-fixed transition-all" href="#">Press</a>
+<a class="block text-on-surface dark:text-on-primary-fixed font-body-md text-body-md hover:text-primary dark:hover:text-on-primary-fixed transition-all" href="#">Contact</a>
+</div>
+<!-- Newsletter Signup (Bonus UI element fitting the brand) -->
+<div class="col-span-1 mt-8 md:mt-0">
+<h4 class="font-label-caps text-label-caps text-primary mb-4">JOIN THE EDITORIAL</h4>
+<div class="relative border-b border-outline-variant focus-within:border-primary transition-colors">
+<input class="w-full bg-transparent border-none p-0 pb-2 focus:ring-0 font-body-md text-body-md placeholder-outline-variant text-primary" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="absolute right-0 top-0 bottom-2 text-primary hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
 </footer>
+<script>
+        // Simple script to handle sticky nav background transparency on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.classList.replace('bg-surface/80', 'bg-surface/95');
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.classList.replace('bg-surface/95', 'bg-surface/80');
+            }
+        });
+    </script>
 </body></html>
