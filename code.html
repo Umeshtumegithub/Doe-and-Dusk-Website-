@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doe and Dusk | Modern Luxury Womenswear</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#ffe088",
+                    "primary": "#003633",
+                    "error": "#ba1a1a",
+                    "secondary": "#71585b",
+                    "surface-container-low": "#f6f3f4",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#281719",
+                    "secondary-fixed-dim": "#debfc2",
+                    "secondary-fixed": "#fcdbde",
+                    "on-surface-variant": "#404847",
+                    "background": "#fcf8f9",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "surface-container-highest": "#e5e2e3",
+                    "on-secondary-fixed-variant": "#584144",
+                    "outline": "#707977",
+                    "primary-container": "#134e4a",
+                    "on-tertiary-container": "#4e3d00",
+                    "surface-tint": "#316763",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "tertiary": "#735c00",
+                    "primary-fixed-dim": "#9ad1cb",
+                    "inverse-on-surface": "#f3f0f1",
+                    "on-tertiary-fixed": "#241a00",
+                    "secondary-container": "#f9d8db",
+                    "primary-fixed": "#b5ede7",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#144f4b",
+                    "surface-variant": "#e5e2e3",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#87beb8",
+                    "inverse-primary": "#9ad1cb",
+                    "surface": "#fcf8f9",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#fcf8f9",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f0edee",
+                    "tertiary-container": "#cba72f",
+                    "on-primary-fixed": "#00201e",
+                    "inverse-surface": "#303031",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#eae7e8",
+                    "surface-dim": "#dcd9da",
+                    "on-secondary-container": "#755c5f",
+                    "outline-variant": "#bfc8c6",
+                    "on-surface": "#1b1b1c",
+                    "on-background": "#1b1b1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "body-md": [
+                            "Manrope"
+                    ],
+                    "headline-lg-mobile": [
+                            "Playfair Display"
+                    ],
+                    "headline-lg": [
+                            "Playfair Display"
+                    ],
+                    "label-md": [
+                            "Manrope"
+                    ],
+                    "headline-xl": [
+                            "Playfair Display"
+                    ],
+                    "label-sm": [
+                            "Manrope"
+                    ],
+                    "body-lg": [
+                            "Manrope"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-xl": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+        },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-icon {
+          font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Custom Cart Drawer Transition */
+        #cart-drawer {
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        #cart-drawer.open {
+            transform: translateX(0);
+        }
+        #cart-overlay {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        #cart-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        
+        /* Product Image Hover Swap */
+        .product-image-container .hover-img {
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .product-image-container:hover .hover-img {
+            opacity: 1;
+        }
+        .product-image-container:hover .base-img {
+            opacity: 0;
+        }
+        .base-img {
+            transition: opacity 0.5s ease;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary/20 selection:text-primary">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-surface-dim w-full top-0 sticky z-40 border-b border-outline-variant/30">
+<div class="flex justify-between items-center w-full px-margin-desktop py-base max-w-container-max mx-auto md:px-margin-desktop px-margin-mobile">
+<!-- Mobile Menu Toggle (Left) -->
+<button aria-label="Open Menu" class="md:hidden p-2 -ml-2 text-primary dark:text-primary-fixed">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim shrink-0" href="#">
+                Doe and Dusk
+            </a>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
+<a class="text-primary dark:text-primary-fixed font-label-md text-label-md uppercase tracking-widest font-bold border-b-2 border-primary pb-1 cursor-pointer transition-all active:scale-95" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors font-label-md text-label-md uppercase tracking-widest cursor-pointer transition-all active:scale-95" href="#story">Story</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors font-label-md text-label-md uppercase tracking-widest cursor-pointer transition-all active:scale-95" href="#collection">Collection</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors font-label-md text-label-md uppercase tracking-widest cursor-pointer transition-all active:scale-95" href="#journal">Journal</a>
+</nav>
+<!-- Actions (Right) -->
+<div class="flex items-center gap-4 shrink-0 text-primary dark:text-primary-fixed">
+<button aria-label="Account" class="p-2 hover:opacity-80 transition-opacity duration-300 cursor-pointer active:scale-95 hidden md:block">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button aria-label="Cart" class="p-2 hover:opacity-80 transition-opacity duration-300 cursor-pointer active:scale-95 relative" id="cart-toggle-btn">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-primary dark:bg-primary-fixed rounded-full hidden" id="cart-badge"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="relative w-full h-[819px] min-h-[600px] flex items-center justify-center overflow-hidden" id="home">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full" data-alt="A breathtaking editorial fashion shot of a model wearing a flowing, minimalist deep teal dress standing on a sun-drenched coastal cliff at golden hour. The soft, warm light of dusk creates a high-contrast, premium aesthetic. The composition is expansive, leaving ample whitespace (or sky-space) for elegant typography. The style is modern luxury womenswear, evocative of unattainable attainable luxury." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDqFs1g4ab2MQRZyqji9oJPyP_ZTyBc6zo4UMsqKfKtvVDkQb-4VuWJKWSokpwWvL9x2IVr0WkvD9-rIVq8CO67gPtrQBH9tdjGs6xcrEauxZZkiYwa_N9-9kb1VXK5Bow7FbDsInDWb4rgOmpHFEInWJL7FghmA_uezmHKLKJtLvteueH6oB27zfXILr_5lI8kS2W15Kvc--0taoBdBmxS6qDrlsLoxuuahF0Uf-zeQfM5MnAh17I')"></div>
+<!-- Overlay to ensure text legibility -->
+<div class="absolute inset-0 bg-background/20 backdrop-blur-[2px]"></div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-[800px] mx-auto flex flex-col items-center">
+<h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-primary mb-6">Embrace the Elegance of Everyday</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">Discover a collection where refined editorial aesthetics meet effortless utility. Designed for the modern woman who demands both luxury and comfort.</p>
+<a class="bg-primary text-on-primary font-label-md text-label-md uppercase tracking-widest px-8 py-4 rounded hover:bg-primary/90 transition-colors duration-300 shadow-sm cursor-pointer inline-flex items-center justify-center" href="#collection">
+                    Explore Collection
+                </a>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-[120px] px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="story">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<!-- Text Column (Spans 5 cols) -->
+<div class="md:col-span-5 md:pr-12 order-2 md:order-1 mt-12 md:mt-0">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">Our Story</h2>
+<div class="w-12 h-[1px] bg-primary mb-8"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        Born from a desire to bridge the gap between high-fashion editorial sophistication and the practical needs of everyday life, Doe and Dusk was founded on the principle of critical quality.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        We believe that luxury should be attainable, and beauty should not come at the expense of comfort. Every piece is meticulously crafted to offer an effortless interface with your life, ensuring you feel as powerful as you look, from dawn until dusk.
+                    </p>
+</div>
+<!-- Image Column (Spans 7 cols, asymmetric) -->
+<div class="md:col-span-7 order-1 md:order-2">
+<div class="relative aspect-[4/3] md:aspect-[16/10] overflow-hidden rounded bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A sophisticated behind-the-scenes glimpse into a bright, airy fashion atelier. Soft natural light streams in through large windows, illuminating a dress form draped in delicate blush silk. In the foreground, out of focus, rest fabric swatches and tailoring shears on a minimalist white table. The mood is calm, creative, and focused on exquisite craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu-h6b_AwS-b04CSfnIpV2Xl5KQfPrsRktLsdg_7u7cs2h0ZNx_izi0wPrgwNc48Ro19T-8_y9TQNOLk2FajdG0fAyAItCCh2L-zMQTDo_veZ5HZPpITFXGkyPUBO6-INu8yf20t3XqrUlSq77NLTcqjEupYNQO8UIJF3G9bktGXkYFhgsTa2mQX4M0GhrBS1PLsTmQNxOMT6DS7AnbKW0bM_rJjIWIuABKtwCCt1yzdBfUx3YFE4"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Product Section -->
+<section class="py-[120px] px-margin-mobile md:px-margin-desktop bg-background" id="collection">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Featured Piece</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
+<!-- Product Images (Left side) -->
+<div class="flex flex-col gap-4">
+<!-- Main Image Container with Hover Swap -->
+<div class="product-image-container relative aspect-[3/4] rounded overflow-hidden bg-surface-variant cursor-crosshair">
+<!-- Base Image (Folded/Detail) -->
+<img class="base-img absolute inset-0 w-full h-full object-cover z-10" data-alt="A highly detailed close-up shot of a luxurious deep teal silk slip dress neatly folded on a pristine white marble surface. The lighting highlights the rich texture and delicate sheen of the fabric. The composition is minimalist and editorial, focusing entirely on the material quality and subtle stitching details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7s_E-JAJ2exbdQwNLLxAWlju3L2ylOwqDMjH4wUP3Oi7xkaTRpaGlpx13NDJbp3Mrq7YQjjHaoOYgpIwwzzy17ADXPEv8BY9MVDwGcV-41-VpDrRhJhETEzrOnNxb3HFwSMzxOd2UzGnAf76yYZ2Q-2sC5L9_2rgIfzeXXg6P2JtjxsubmlOCrXoTJUS5zuY-zXlIqH1SDN25NjYbFK7JV4m8MzAuQIgSyT8aYC7054MUXegvJV4"/>
+<!-- Hover Image (Model Wearing) -->
+<img class="hover-img absolute inset-0 w-full h-full object-cover z-20" data-alt="A full-length editorial fashion photograph of a confident woman wearing a deep teal silk slip dress, standing in a brightly lit, minimalist studio with a subtle shadow cast behind her. The dress drapes elegantly, showing its fluid movement and flawless fit. The mood is modern, chic, and effortlessly luxurious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFLvWV1g_9wqul3tap-7R869MmZ0iBI1q0EzSCgc5nw4Z8QL9A3OkFVsdWMuXz3eICOEYaXiaXgjNnDq6PsLN9NfXz2UkCNgz3Cnd0blJCCUxpQDDbITHGOlQBy62kUDbRSOI8WV7yqtWrcqk95WYYAev4AgvPTHDv2PTF40HDfCQ8PvhBn7FKKMgz8MP8zvBdj9D-LiWhy879oBh7jaAWP6CeRDvs9HcElK3jYacGX0K245Q-q-Y"/>
+<!-- Badges -->
+<div class="absolute top-4 left-4 z-30 flex gap-2">
+<span class="bg-surface-container-lowest text-primary font-label-sm text-label-sm px-3 py-1 rounded-full uppercase tracking-wider shadow-sm">New</span>
+</div>
+</div>
+<!-- Thumbnail Gallery -->
+<div class="grid grid-cols-4 gap-4">
+<button class="aspect-square rounded overflow-hidden border border-primary/20 bg-surface-variant focus:outline-none focus:ring-2 focus:ring-primary">
+<img class="w-full h-full object-cover" data-alt="Thumbnail showing the back detail of the deep teal silk slip dress, highlighting elegant crossover spaghetti straps." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ5_xhJv0BNUN0ZRAvFazpC8OcLd15GBmH1gCxwhyi0NAHUfXPHNsDdNurXHOpUwWUbegrB2XA9kDxaLHx7OdGRoz_pLjc00vMui2kaweU0hmikoxEvpOBiLVINrJeU9xFmLPf2pdp0Benu3rc9jsMNniQRDaq6jdjhz9rEfyS7UWWazVvp_hfV5l-lKPe4bqmHCUbTvuk28-rfO09jG3GQafThptR1Mg_pnoswH7vSMDPZgzlqCg"/>
+</button>
+<button class="aspect-square rounded overflow-hidden border border-transparent hover:border-primary/20 bg-surface-variant focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Thumbnail close-up of the delicate lace trim along the neckline of the deep teal silk dress." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHUrQiFluKF0IHP2mMlaiqUDKsZZaHp6QwSj-EPWOAFJ0DL1fsa35OTppB6HU1Spb9UmMHWLyu9CNOMjpSrtCvyb9Ws9SA4WFAXqiAO2-W__SYJMKNRuhX9oI6Rb6SFF2yx5BfC8koIB_orpBg8g279Ik6zTPez4UBU02uj57QKuCOG7qVeuvbpTVlPS6Z3JYzDEi-RDIA16Hwj_yoBcOymlWJ6ZQib75GpW0l6v8OcSzTLqmdgZQ"/>
+</button>
+<button class="aspect-square rounded overflow-hidden border border-transparent hover:border-primary/20 bg-surface-variant focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Thumbnail showing the dress draped over a minimalist chair in a bright room." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx1eouV4f4o9RRBW4vSTLZMcbCaOCGxPFUdbqHj3X49gs8w8k4ITp8jJfrJTBfqy0dkd1AhOE_KvqURq9ZKyPOkJOoN6QqlG7PmU7o0TGG9KjTsv3-HZ2YWpTyHoB8ggkPuLoR2_HUg3Z3GnMojCgp79VdDGdtODwlvLHSE0XRHiEFkNS8ti3cIQd7NBMQRv_M3bfx4cmbCWrNt1DPwLo6v6vRfpshKnV4hQUrZW2pxbo7g3ohhck"/>
+</button>
+<button class="aspect-square rounded overflow-hidden border border-transparent hover:border-primary/20 bg-surface-variant flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[32px]">play_circle</span>
+</button>
+</div>
+</div>
+<!-- Product Details (Right side) -->
+<div class="flex flex-col sticky top-24">
+<div class="mb-2 text-on-surface-variant font-label-sm uppercase tracking-widest">The Signature Collection</div>
+<h1 class="font-headline-xl text-[36px] md:text-headline-xl text-primary mb-4">The Midnight Silk Slip</h1>
+<div class="font-body-lg text-body-lg text-primary mb-8">$245.00</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                            Crafted from 100% pure mulberry silk, this slip dress is the epitome of versatile luxury. Designed with an intentional bias cut to flatter while ensuring fluid movement. Perfect for an evening out or sophisticated lounging at home.
+                        </p>
+<!-- Size Selector -->
+<div class="mb-8">
+<div class="flex justify-between items-center mb-4">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Select Size</span>
+<button class="font-label-sm text-label-sm text-on-surface-variant underline hover:text-primary transition-colors">Size Guide</button>
+</div>
+<div class="grid grid-cols-5 gap-3" id="size-selector">
+<button class="size-btn aspect-square border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary rounded font-label-md transition-all flex items-center justify-center">XS</button>
+<button aria-pressed="true" class="size-btn aspect-square border border-primary bg-primary text-on-primary rounded font-label-md transition-all flex items-center justify-center shadow-sm">S</button>
+<button class="size-btn aspect-square border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary rounded font-label-md transition-all flex items-center justify-center">M</button>
+<button class="size-btn aspect-square border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary rounded font-label-md transition-all flex items-center justify-center">L</button>
+<button class="size-btn aspect-square border border-outline-variant text-on-surface-variant opacity-50 cursor-not-allowed rounded font-label-md flex items-center justify-center relative overflow-hidden" disabled="">
+                                    XL
+                                    <div class="absolute inset-0 w-full h-[1px] bg-outline-variant top-1/2 -translate-y-1/2 rotate-45"></div>
+</button>
+</div>
+</div>
+<!-- Critical Action Button -->
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md uppercase tracking-widest py-4 rounded hover:bg-primary/90 transition-colors duration-300 shadow-sm flex items-center justify-center gap-2 mb-6 group" id="add-to-cart-main">
+<span>Add to Cart</span>
+<span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<!-- Additional Details Accordion (Simplified) -->
+<div class="border-t border-outline-variant/30 divide-y divide-outline-variant/30">
+<details class="group py-4 cursor-pointer">
+<summary class="flex justify-between items-center font-label-md text-primary uppercase tracking-wider list-none">
+                                    Fabric &amp; Care
+                                    <span class="material-symbols-outlined group-open:-scale-y-100 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 font-body-md text-on-surface-variant text-sm">
+                                    100% Mulberry Silk. Dry clean only to preserve texture and color vibrancy. Cool iron if necessary.
+                                </div>
+</details>
+<details class="group py-4 cursor-pointer">
+<summary class="flex justify-between items-center font-label-md text-primary uppercase tracking-wider list-none">
+                                    Shipping &amp; Returns
+                                    <span class="material-symbols-outlined group-open:-scale-y-100 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 font-body-md text-on-surface-variant text-sm">
+                                    Free standard shipping on orders over $150. Returns accepted within 14 days of delivery with tags attached.
+                                </div>
+</details>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Checkout / Pre-footer Section -->
+<section class="py-[80px] px-margin-mobile md:px-margin-desktop bg-surface-container-low border-t border-outline-variant/20">
+<div class="max-w-3xl mx-auto text-center">
+<span class="material-symbols-outlined text-primary text-[48px] mb-4 filled-icon">verified_user</span>
+<h2 class="font-headline-md text-primary mb-4">Secure &amp; Seamless Checkout</h2>
+<p class="font-body-md text-on-surface-variant mb-8 max-w-lg mx-auto">
+                     Experience our frictionless checkout process powered by RazorPay. We ensure your details are protected with bank-level security.
+                 </p>
+<div class="flex justify-center gap-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<!-- Conceptual logos represented by icons for demo -->
+<div class="flex items-center gap-2 font-label-sm text-on-surface font-bold"><span class="material-symbols-outlined">payments</span> RazorPay</div>
+<div class="flex items-center gap-2 font-label-sm text-on-surface font-bold"><span class="material-symbols-outlined">credit_card</span> Visa</div>
+<div class="flex items-center gap-2 font-label-sm text-on-surface font-bold"><span class="material-symbols-outlined">credit_card</span> Mastercard</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component from JSON -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-margin-desktop max-w-container-max mx-auto md:px-margin-desktop px-margin-mobile">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed shrink-0" href="#">
+                    Doe and Dusk
+                </a>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant text-sm mt-2">
+                    Attainable luxury for the modern woman.
+                </p>
+</div>
+<!-- Links Columns -->
+<div class="col-span-1 md:col-span-2 grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-primary dark:text-primary-fixed uppercase tracking-wider mb-2">Support</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer text-sm" href="#">Contact Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer text-sm" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-primary dark:text-primary-fixed uppercase tracking-wider mb-2">Legal</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer text-sm" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer text-sm" href="#">Privacy Policy</a>
+</div>
+</div>
+<!-- Newsletter / Social -->
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<h4 class="font-label-md text-primary dark:text-primary-fixed uppercase tracking-wider mb-2">Join the Club</h4>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-2 font-body-md text-sm focus:outline-none focus:border-primary focus:ring-0 placeholder:text-outline/70 transition-colors" placeholder="Email address" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-primary hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Copyright -->
+<div class="col-span-1 md:col-span-4 mt-12 pt-8 border-t border-outline-variant/30 text-center md:text-left font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant text-sm">
+                © 2024 Doe and Dusk. All rights reserved.
+            </div>
+</div>
+</footer>
+<!-- Glassmorphism Cart Drawer Overlay -->
+<div class="fixed inset-0 bg-on-background/20 backdrop-blur-sm z-50" id="cart-overlay"></div>
+<!-- Slide-in Cart Drawer -->
+<div class="fixed top-0 right-0 h-full w-full sm:w-[400px] bg-surface-container-lowest shadow-2xl z-50 flex flex-col" id="cart-drawer">
+<!-- Drawer Header -->
+<div class="flex items-center justify-between p-6 border-b border-outline-variant/20">
+<h2 class="font-headline-md text-primary">Your Cart (1)</h2>
+<button class="p-2 -mr-2 text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-variant/50" id="close-cart-btn">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Drawer Body (Items) -->
+<div class="flex-1 overflow-y-auto p-6">
+<!-- Sample Cart Item -->
+<div class="flex gap-4 mb-6">
+<div class="w-20 h-24 bg-surface-variant rounded overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Small thumbnail image of the folded deep teal silk slip dress." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC96amnLhdFBZEJTAblZZAHK2XGvhS10RHx_re2cnLaQS7jpn75tWGI3nI3KIdDvccDK5R6g7nskSlxZIVjOtVDFejzD8B6uSLAjKYMpB4anG37yUaeX4o1RPHpck3x877hfl_hNaHgrz-IQQABEYziRQuZpTIx21OAY97esIHum6RsephW_gyPFHooFL_PLc7ecpwC6sNyqHT121MKxzL3f4hiqNV3o4Ga-2Qk9EZJgiBGsBXTlB0"/>
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-label-md text-primary">The Midnight Silk Slip</h3>
+<button class="text-on-surface-variant hover:text-error transition-colors"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+</div>
+<div class="font-body-md text-sm text-on-surface-variant mb-2">Size: S</div>
+<div class="flex justify-between items-center mt-auto">
+<div class="flex items-center border border-outline-variant rounded">
+<button class="px-2 py-1 text-on-surface-variant hover:bg-surface-variant transition-colors">-</button>
+<span class="px-2 font-label-sm">1</span>
+<button class="px-2 py-1 text-on-surface-variant hover:bg-surface-variant transition-colors">+</button>
+</div>
+<div class="font-label-md text-primary">$245.00</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Drawer Footer (Checkout) -->
+<div class="p-6 bg-surface-container-low border-t border-outline-variant/20">
+<div class="flex justify-between items-center mb-4 font-label-md text-primary">
+<span>Subtotal</span>
+<span>$245.00</span>
+</div>
+<p class="font-body-md text-xs text-on-surface-variant mb-6 text-center">Shipping &amp; taxes calculated at checkout.</p>
+<!-- Quick Checkout Integration Area -->
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md uppercase tracking-widest py-4 rounded hover:bg-primary/90 transition-colors duration-300 shadow-sm flex items-center justify-center gap-2">
+                Checkout securely
+            </button>
+<div class="mt-4 flex items-center justify-center gap-2 text-on-surface-variant text-xs">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+                Powered by RazorPay
+            </div>
+</div>
+</div>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Size Selection Logic
+            const sizeBtns = document.querySelectorAll('.size-btn:not([disabled])');
+            sizeBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active state from all
+                    sizeBtns.forEach(b => {
+                        b.classList.remove('bg-primary', 'text-on-primary', 'border-primary', 'shadow-sm');
+                        b.classList.add('border-outline-variant', 'text-on-surface-variant');
+                        b.setAttribute('aria-pressed', 'false');
+                    });
+                    // Add active state to clicked
+                    btn.classList.add('bg-primary', 'text-on-primary', 'border-primary', 'shadow-sm');
+                    btn.classList.remove('border-outline-variant', 'text-on-surface-variant', 'hover:border-primary', 'hover:text-primary');
+                    btn.setAttribute('aria-pressed', 'true');
+                });
+            });
+
+            // Cart Drawer Logic
+            const cartToggleBtn = document.getElementById('cart-toggle-btn');
+            const closeCartBtn = document.getElementById('close-cart-btn');
+            const cartDrawer = document.getElementById('cart-drawer');
+            const cartOverlay = document.getElementById('cart-overlay');
+            const addToCartMain = document.getElementById('add-to-cart-main');
+            const cartBadge = document.getElementById('cart-badge');
+
+            function openCart() {
+                cartDrawer.classList.add('open');
+                cartOverlay.classList.add('open');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            }
+
+            function closeCart() {
+                cartDrawer.classList.remove('open');
+                cartOverlay.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+
+            cartToggleBtn.addEventListener('click', openCart);
+            closeCartBtn.addEventListener('click', closeCart);
+            cartOverlay.addEventListener('click', closeCart);
+
+            // Simulate adding to cart
+            addToCartMain.addEventListener('click', () => {
+                const originalText = addToCartMain.innerHTML;
+                addToCartMain.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">sync</span><span>Adding...</span>';
+                
+                setTimeout(() => {
+                    addToCartMain.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span><span>Added</span>';
+                    addToCartMain.classList.add('bg-primary-container', 'text-on-primary-container');
+                    addToCartMain.classList.remove('bg-primary', 'text-on-primary');
+                    cartBadge.classList.remove('hidden');
+                    
+                    setTimeout(() => {
+                        openCart();
+                        // Reset button state
+                        setTimeout(()=>{
+                            addToCartMain.innerHTML = originalText;
+                            addToCartMain.classList.remove('bg-primary-container', 'text-on-primary-container');
+                            addToCartMain.classList.add('bg-primary', 'text-on-primary');
+                        }, 500);
+                    }, 800);
+                }, 600);
+            });
+        });
+    </script>
+</body></html>
